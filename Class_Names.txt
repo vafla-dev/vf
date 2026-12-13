@@ -1,0 +1,30 @@
+﻿<color=#EC2222>「SCP-173」</color>
+Class-D Personnel
+Spectator
+<color=#EC2222>「SCP-106」</color>
+Nine-Tailed Fox Specialist
+<color=#EC2222>「SCP-049」</color>
+Scientist
+<color=#EC2222>「SCP-079」</color>
+Chaos Insurgency Conscript
+<color=#EC2222>「SCP-096」</color>
+<color=#EC2222>「SCP-049-2」</color>
+Nine-Tailed Fox Sergeant
+Nine-Tailed Fox Captain
+Nine-Tailed Fox Private
+Tutorial
+Facility Guard
+<color=#EC2222>「SCP-939」</color>
+-
+Chaos Insurgency Rifleman
+Chaos Insurgency Marauder
+Chaos Insurgency Repressor
+Overwatch
+Filmmaker
+<color=#EC2222>「SCP-3114」</color>
+Destroyed
+<color=#EC2222>「SCP-1507」</color>
+<color=#EC2222>「SCP-1507-Alpha」</color>
+<color=#EC2222>「SCP-1507-049」</color>
+Nine-Tailed Flamingo
+Chaos Insurgency Flamingo

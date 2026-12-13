@@ -1,0 +1,38 @@
+<color=red><size=80>YOU HAVE BEEN KICKED</size></color>\nThe server was forced to stop the connection.
+<color=red><size=80>DISCONNECTED</size></color>\nThe specified host is not available.
+<color=red><size=80>DISCONNECTED</size></color>\nThe specified connection ID does not exist.
+<color=red><size=80>DISCONNECTED</size></color>\nThe specified channel does not exist.
+<color=red><size=80>DISCONNECTED</size></color>\nServer is full.
+<color=red><size=80>DISCONNECTED</size></color>\nReceived wrong packet.
+<color=red><size=80>DISCONNECTED</size></color>\nConnection lost (timed out).
+<color=red><size=80>DISCONNECTED</size></color>\nConnection lost (timed out).
+<color=red><size=80>DISCONNECTED</size></color>\nOperation is not supported.
+<color=red><size=80>DISCONNECTED</size></color>\nYour game version is different from the server.
+<color=red><size=80>DISCONNECTED</size></color>\nInvalid server config.
+<color=red><size=80>DISCONNECTED</size></color>\nThe address is invalid or could not be resolved.
+<color=red><size=80>DISCONNECTED</size></color>\nAn unexpected problem has occurred!
+<color=red><size=80>PLEASE WAIT</size></color>\n<size=35>Establishing connection...</size>
+<color=red><size=80>ROUND RESTART</size></color>\n<size=35>The round is restarting...</size>
+<color=red><size=80>PLEASE WAIT</size></color>\n<size=35>Loading tutorial...</size>
+<color=red><size=80>VERSION INCOMPATIBILITY</size></color>\nYour game version is different from the server\n(Client - [your]; Server - [server])
+<color=red><size=80>CONNECTED</size></color>\n<size=35>Loading the level...</size>
+<size=35>Loading the facility...</size>
+<color=red><size=80>DISCONNECTED</size></color>\nUnspecified error occurred on the server.
+<color=red><size=80>DISCONNECTED</size></color>\nThis server requires authentication by central servers.
+<color=red><size=80>DISCONNECTED</size></color>\nYou are not whitelisted on this server.
+<color=red><size=80>DISCONNECTED</size></color>\nYou have been globally banned.
+<color=red><size=80>DISCONNECTED</size></color>\nYou have been globally banned: [reason].
+<color=red><size=80>DISCONNECTED</size></color>\nYou have been banned from this server.
+<color=red><size=80>DISCONNECTED</size></color>\nYou have been banned from this server.\nBan expires: [date] [time]
+<color=red><size=80>DISCONNECTED</size></color>\nYour authentication token has expired.\nServer might have invalid time or timezone set.\nPlease contact an server administrator.
+<color=red><size=80>DISCONNECTED</size></color>\nYou have been rate limited. Try again in a few seconds.
+<color=red><size=80>DISCONNECTED</size></color>\nServer is not accepting connections from your geographic location.\nServer name or info may contain more details.
+<color=red><size=80>DISCONNECTED</size></color>\nYou have been kicked by a server modification.\n\nReason: [reason]\nThis is a server modification, not a game feature.\nContact an server administrator for more information.
+<color=red><size=80>DISCONNECTED</size></color>\nYour authentication token has been rejected by the server.\nPlease restart the game and try again or contact studio technical support.
+<color=red><size=80>DISCONNECTED</size></color>\nYou have been banned from this server.\nReason: [reason]
+<color=red><size=80>DISCONNECTED</size></color>\nYou have been banned from this server.\nBan expires: [date] [time]\nReason: [reason]
+<color=red><size=80>Please wait</size></color>\nProcessing server security verification...
+<color=red><size=80>DISCONNECTED</size></color>\nFailed to process server security verification.
+<color=red><size=80>DISCONNECTED</size></color>\nProcessing of server security verification was too slow for the server.\nPlease try again or contact server administrator.
+<color=red><size=80>AUTH ERROR</size></color>\nCentral Server Message: [message].
+<color=red><size=80>DISCONNECTED</size></color>\nServer is shutting down.
